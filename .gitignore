@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+backend/fake_jobs.db
+uploads/
+
+
+ml_model/fake_job_postings.csv

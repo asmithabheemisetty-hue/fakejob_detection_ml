@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102a24">
+    <title>GoodWork — job listings and employer review</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+    <script src="/assets/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" data-page="jobs" aria-label="GoodWork home">
+        <span class="brand-mark">G</span>
+        <span>goodwork<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <button class="nav-link active" type="button" data-page="jobs">Find work</button>
+        <button class="nav-link" type="button" data-page="about">About</button>
+        <button class="nav-link" type="button" data-page="submit">Post a job</button>
+        <button class="nav-link" type="button" data-page="my-jobs">My submissions</button>
+        <button class="nav-link" type="button" data-page="register">Create account</button>
+        <button class="nav-link" type="button" data-page="login">Sign in</button>
+        <button class="nav-link" type="button" data-page="admin">Admin</button>
+        <button class="nav-link hidden" type="button" data-action="logout">Sign out</button>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <div id="notice" class="notice hidden" role="status" aria-live="polite"></div>
+      <div id="page-content"></div>
+    </main>
+
+    <footer class="footer">
+      <span>GoodWork</span>
+      <span>Every opportunity reviewed. Every applicant respected.</span>
+    </footer>
+  </body>
+</html>
